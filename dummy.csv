@@ -1,0 +1,2 @@
+product_id,name,category,quantity_in_stock,selling_price,expiry_date,alert_threshold_days,avg_daily_sales
+TEST_001,Test,Dairy,10,1,2025-01-01,3,1
